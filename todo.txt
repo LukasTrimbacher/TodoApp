@@ -1,3 +1,5 @@
 1. Shop groceries
 2. Cook lunch
 3. Laundry
+4. Clean
+5. Shower
