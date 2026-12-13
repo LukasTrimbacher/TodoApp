@@ -1,4 +1,4 @@
-# TodoApp UE SE
+# TodoApp UE-SE
 ### This is a Git-Repo for the 4th assignement in Softwareengineering. It is used to learn git basics and the different scenarios get documented in this readme.
 
 ### Scenario 1:
