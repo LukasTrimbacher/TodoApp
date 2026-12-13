@@ -2,5 +2,5 @@
 2. Cook lunch (HIGH)
 3. Laundry (MID)
 4. Clean (LOW)
-5. Shower
-6. Fill up the car
+5. Shower (MID)
+6. Fill up the car (HIGH)
