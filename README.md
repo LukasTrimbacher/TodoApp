@@ -94,4 +94,21 @@
 | -------- | ------- |
 | 1 | git branch |
 | 2 | git switch |
-| 3 |
+| 3 | change readme |
+| 4/5 | git add/git commit |
+| 6 | git switch |
+| 7 | change readme |
+| 8/9 | git add/git commit |
+| 10 | git merge -> conflict |
+| 11 | removed branch header |
+| 12/13 | git add / git commit |
+| 14 | merge conflict resolved |
+
+| Question   | Anwser |
+| -------- | ------- |
+| 1 | Ein Merge-Konflikt entsteht, wenn Git Änderungen aus verschiedenen Branches nicht automatisch zusammenführen kann. |
+| 2 | <<<<<<< HEAD ======= >>>>>>> Branchname
+| 3 | Man öffnet die betroffene Datei, entscheidet, welche Änderungen übernommen werden sollen, und entfernt die Konfliktmarkierungen. |
+
+### Scenario 7:
+
