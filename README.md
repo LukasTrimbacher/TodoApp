@@ -1,4 +1,4 @@
-# TodoApp UE-SE
+
 ### This is a Git-Repo for the 4th assignement in Softwareengineering. It is used to learn git basics and the different scenarios get documented in this readme.
 
 ### Scenario 1:
@@ -94,4 +94,62 @@
 | -------- | ------- |
 | 1 | git branch |
 | 2 | git switch |
-| 3 |
+| 3 | git add / git commit |
+| 4 | git switch |
+| 5 | git add / git commit |
+| 6 | git merge -> conflict |
+| 7 | resolve conlfict in readme |
+| 8 | git add / git commit |
+
+| Question   | Anwser |
+| -------- | ------- |
+| 1 | Ein Merge-Konflikt entsteht, wenn Git Änderungen aus verschiedenen Branches nicht automatisch zusammenführen kann. |
+| 2 | <<<<<<< HEAD ======= >>>>>>> branchname | 
+| 3 | Man öffnet die betroffene Datei, entscheidet, welche Änderungen übernommen werden sollen, und entfernt die Konfliktmarkierungen. |
+
+### Scenario 7:
+
+| Step   | Command/Action |
+| -------- | ------- |
+| 1 | change todo |
+| 2/3 | git add /git commit |
+| 4 | git revert HEAD |
+
+| Question   | Anwser |
+| -------- | ------- |
+| 1 | git revert erstellt einen neuen Commit, der die Änderungen eines früheren Commits rückgängig macht. |
+| 2 |Git bewahrt dadurch die vollständige Versionsgeschichte. Man kann nachvollziehen, wann eine Änderung vorgenommen und wann sie wieder rückgängig gemacht wurde. |
+| 3 | git revert: Macht Änderungen durch einen neuen Commit rückgängig. Die Historie bleibt erhalten. git reset: Verschiebt den aktuellen Branch-Zeiger auf einen früheren Commit. Je nach Option können dabei Commits aus der aktuellen Branch-Historie entfernt und Änderungen im Arbeitsverzeichnis oder in der Staging Area beeinflusst werden. |
+
+### Scenario 8:
+
+| Step   | Command/Action |
+| -------- | ------- |
+| 1 | chnage todo |
+| 2 | git stash |
+| 3/4 | git switch |
+| 5 | git stash pop |
+
+| Question   | Anwser |
+| -------- | ------- |
+| 1 | git stash speichert vorübergehend nicht committete Änderungen. |
+| 2 | Stashing ist sinnvoll, wenn man eine Arbeit unterbrechen muss, beispielsweise um einen dringenden Fehler in einem anderen Branch zu beheben, ohne die aktuelle Arbeit bereits committen zu müssen. | 
+| 3 | git stash apply: Stellt die gespeicherten Änderungen wieder her, behält den Stash-Eintrag aber in der Liste. git stash pop: Stellt die Änderungen wieder her und entfernt den Stash-Eintrag bei erfolgreicher Anwendung. |
+
+### Scenario 9: 
+
+| Step   | Command/Action |
+| -------- | ------- |
+| 1 | create repo |
+| 2 | git remote add origin |
+| 3 | git push -u origin |
+| 4 | change on git web |
+| 5 | git fetch |
+| 6 | git pull | 
+| 7 | git add/git commit/ git push |
+
+| Question   | Anwser |
+| -------- | ------- |
+| 1 | Lokales Repository: Befindet sich auf dem eigenen Computer und enthält die lokale Versionsgeschichte. Remote-Repository: Befindet sich auf einem Server, beispielsweise GitHub oder GitLab, und ermöglicht den Austausch von Änderungen mit anderen Entwicklern. | 
+| 2 | git fetch: Lädt neue Informationen und Commits aus dem Remote-Repository herunter, ohne den aktuellen Branch automatisch zu integrieren. git pull: Lädt Änderungen herunter und integriert sie anschließend in den aktuellen Branch.| 
+| 3 | git push überträgt lokale Commits auf das Remote-Repository. |

@@ -4,3 +4,4 @@
 4. Clean (LOW)
 5. Shower (MID)
 6. Fill up the car (HIGH)
+7. Fix Sink (HIGH)
