@@ -1,6 +1,6 @@
-1. Shop groceries
-2. Cook lunch
-3. Laundry
-4. Clean
+1. Shop groceries (HIGH)
+2. Cook lunch (HIGH)
+3. Laundry (MID)
+4. Clean (LOW)
 5. Shower
 6. Fill up the car
