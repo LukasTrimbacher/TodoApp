@@ -153,3 +153,20 @@
 | 1 | Lokales Repository: Befindet sich auf dem eigenen Computer und enthält die lokale Versionsgeschichte. Remote-Repository: Befindet sich auf einem Server, beispielsweise GitHub oder GitLab, und ermöglicht den Austausch von Änderungen mit anderen Entwicklern. | 
 | 2 | git fetch: Lädt neue Informationen und Commits aus dem Remote-Repository herunter, ohne den aktuellen Branch automatisch zu integrieren. git pull: Lädt Änderungen herunter und integriert sie anschließend in den aktuellen Branch.| 
 | 3 | git push überträgt lokale Commits auf das Remote-Repository. |
+
+### Scenario 10:
+
+| Step   | Command/Action |
+| -------- | ------- |
+| 1 | git clone |
+| 2 | git branch | 
+| 3 | git switch | 
+| 4 | git add / git commit / git push |
+| 5 | git switch |
+| 6 | git fetch / git pull |
+
+| Question   | Anwser |
+| -------- | ------- |
+| 1 | Mehrere Entwickler können unabhängig voneinander auf verschiedenen Branches arbeiten. |
+| 2 | Pull Requests beziehungsweise Merge Requests ermöglichen es, Änderungen vor dem Zusammenführen zu überprüfen. | 
+| 3 | Der Hauptbranch sollte stabil bleiben, weil er die gemeinsame und möglichst fehlerfreie Projektversion darstellt. Neue Funktionen werden zunächst in separaten Branches entwickelt und getestet. Erst nach erfolgreicher Überprüfung werden sie integriert. |
