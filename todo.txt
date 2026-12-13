@@ -6,3 +6,4 @@
 6. Fill up the car (HIGH)
 7. Fix Sink (HIGH)
 9. Test while branching(Lorenz)
+8. Mow the lawn (MID)
